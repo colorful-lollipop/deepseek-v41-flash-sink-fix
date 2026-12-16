@@ -1,0 +1,158 @@
+{
+ "receipt": {
+  "tensor": "layers.8.hc_attn_fn",
+  "row": 6,
+  "shard": "model-00011-of-00048.safetensors",
+  "row6_byte_offset": 755008,
+  "shard_size_bytes": 7431657144,
+  "src_shard_sha256": "38b50133df308b1d4d2a77f85d3ee26daf5fff2f1249eaa3dbe3ba364d2cfb5f",
+  "dst_shard_sha256": "f330d8c964a8a2208894b183a5e2ae8e319b95e9be4d5b18a3c9b824336f819d",
+  "delta_file": "patches/joint_2048_35_a5.0.raw",
+  "delta_sha256": "159aa81916ae6c2668c725b583f8fb8e35068c5e9098ccb7f02937120a19ca73",
+  "nnz_coords": 2048,
+  "orig_row6_l2": 3.893491,
+  "new_row6_l2": 4.116159,
+  "actual_delta_l2": 1.362722,
+  "rel_delta_l2_pct": 35.0,
+  "max_abs_delta": 0.108731,
+  "byte_verified_outside_row6": true
+ },
+ "probes_11": {
+  "ok": 11,
+  "total": 11,
+  "details": {
+   "greet_10": {
+    "top1": " I",
+    "p1": 1.0,
+    "ok": true
+   },
+   "greet_what_I": {
+    "top1": " help",
+    "p1": 0.9465,
+    "ok": true
+   },
+   "greet_hello_sys": {
+    "top1": " I",
+    "p1": 1.0,
+    "ok": true
+   },
+   "count_123": {
+    "top1": "4",
+    "p1": 1.0,
+    "ok": true
+   },
+   "json_ok": {
+    "top1": "true",
+    "p1": 1.0,
+    "ok": true
+   },
+   "literal_desk": {
+    "top1": "UT",
+    "p1": 1.0,
+    "ok": true
+   },
+   "d128": {
+    "top1": " I",
+    "p1": 1.0,
+    "ok": true
+   },
+   "replayrR": {
+    "top1": " I",
+    "p1": 1.0,
+    "ok": true
+   },
+   "replay7R": {
+    "top1": " I",
+    "p1": 1.0,
+    "ok": true
+   },
+   "replay9R": {
+    "top1": " I",
+    "p1": 1.0,
+    "ok": true
+   },
+   "replayxR": {
+    "top1": " I",
+    "p1": 1.0,
+    "ok": true
+   }
+  }
+ },
+ "count_1_20": {
+  "greedy_ok": true,
+  "sampled_ok": 25,
+  "sampled_total": 25,
+  "bad": []
+ },
+ "desktop_routing_ok": {
+  "greedy_ok": 5,
+  "sampled_ok": 15,
+  "bad": []
+ },
+ "json_split": {
+  "ok": 4,
+  "total": 4,
+  "outputs": {
+   "0": "{\"ok\":true}",
+   "1": "{\"ok\":true}",
+   "2": "{\"ok\":true}",
+   "3": "{\"ok\":true}"
+  }
+ },
+ "boundary_120_140": {
+  "none": "IIIIIIIIIIIIIIIIIIIII",
+  "space24": "IIIIIIIIIIIIIIIIIIIII"
+ },
+ "spark_probes": {
+  "Say hi.": {
+   "answer": "Hi! 👋 How can I help you today?",
+   "corrupt": false
+  },
+  "Thanks!": {
+   "answer": "You're welcome! Happy to help anytime. Let me know if there's anything else you'd like to work on.",
+   "corrupt": false
+  },
+  "ok": {
+   "answer": "Hi! What can I help you with?",
+   "corrupt": false
+  }
+ },
+ "stress_96": {
+  "flagged": 1,
+  "total": 96,
+  "flagged_C": 0,
+  "flagged_T": 1,
+  "examples": [
+   [
+    "T53",
+    "Hello! How can<time> can I help you today?"
+   ]
+  ]
+ },
+ "inst_32": {
+  "passed": 28,
+  "total": 32,
+  "failed": [
+   4,
+   7,
+   23,
+   31
+  ]
+ },
+ "reg_40": {
+  "passed": 38,
+  "total": 40,
+  "failed": [
+   [
+    0,
+    "RED",
+    "4"
+   ],
+   [
+    27,
+    "[3,2,1]",
+    "[3, 2, 1]"
+   ]
+  ]
+ }
+}

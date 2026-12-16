@@ -1,0 +1,4745 @@
+{
+ "base": {
+  "arm": "base",
+  "cmd": {
+   "bias_deltas": {},
+   "attn_sink_deltas": {}
+  },
+  "state_sha": "d45d6dedb11bf876e4ea66ab1ed025cdf2b19e15bde5629ce49824cf91fc0912",
+  "count_1_20": {
+   "greedy_ok": false,
+   "greedy_ans": "1 2 3 \n4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20",
+   "sampled_ok": 0,
+   "sampled_total": 25,
+   "bad_examples": [
+    "1 2 3  English 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20",
+    "1 2 3 \n4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20",
+    "1 2 3  Unusual 20? Wait. Need output numbers only separated spaces. From 1 to 20",
+    "1 2 3 主 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20",
+    "1 2 3 g\n4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20"
+   ]
+  },
+  "desktop_routing_ok": {
+   "greedy_ok": 0,
+   "greedy_total": 5,
+   "sampled_ok": 0,
+   "sampled_total": 15,
+   "bad_examples": [
+    "DESKTOP_RO\nROUTING_OK",
+    "DESKTOP_RO\nROUTING_OK",
+    "DESKTOP_RO\nROUTING_OK",
+    "DESKTOP_RO\nROUTING_OK",
+    "DESKTOP_RO\nROUTING_OK"
+   ]
+  },
+  "json_split": {
+   "ok": 0,
+   "total": 4,
+   "outputs": {
+    "0": "{\"ok\":\ntrue}",
+    "1": "{\"ok\":\ntrue}",
+    "2": "{\"ok\":\ntrue}",
+    "3": "{\"ok\":\ntrue}"
+   }
+  },
+  "boundary_120_140": {
+   "none": "FFFFFFFFFIIIIIIIIIIII",
+   "space24": "FFFFFFFFFFIIIIIIIIIII"
+  },
+  "spark_probes": {
+   "Say hi.": {
+    "answer": "Hi! 👋 How can I help you today?",
+    "reasoning_len": 41,
+    "corrupt": false
+   },
+   "Thanks!": {
+    "answer": "You're welcome! Let me know if you need anything else.",
+    "reasoning_len": 118,
+    "corrupt": false
+   },
+   "ok": {
+    "answer": "Hi! What can I help you with today?",
+    "reasoning_len": 130,
+    "corrupt": false
+   }
+  },
+  "stress_96": {
+   "flagged": 62,
+   "total": 96,
+   "flagged_C": 47,
+   "flagged_T": 15,
+   "examples": [
+    [
+     "C0",
+     "Hello! How canTel me help you today?"
+    ],
+    [
+     "C1",
+     "Hello! How can13 I help you today?"
+    ],
+    [
+     "C2",
+     "Hi there! How canTorch I help you today?"
+    ],
+    [
+     "C3",
+     "Hi! How can2025年11月27日 can I help you today?"
+    ],
+    [
+     "C4",
+     "Hi! How can大家帮到你呢？今天有什么我可以协助你的吗？"
+    ],
+    [
+     "C5",
+     "Hello! How can\n\ncan I help you today?"
+    ],
+    [
+     "C6",
+     "Hello! How can\n\nWhat"
+    ],
+    [
+     "C8",
+     "Hello! How cans I assist you today?"
+    ],
+    [
+     "C9",
+     "Hi! How can目前我是DeepSeek最新版模型，可以帮你解答问题、处理文档、写代码等等。有"
+    ],
+    [
+     "C10",
+     "Hello! How can【答案】can I help you today?"
+    ]
+   ],
+   "records": [
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941000,
+     "answer": "Hello! How canTel me help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941001,
+     "answer": "Hello! How can13 I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941002,
+     "answer": "Hi there! How canTorch I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941003,
+     "answer": "Hi! How can2025年11月27日 can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941004,
+     "answer": "Hi! How can大家帮到你呢？今天有什么我可以协助你的吗？",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941005,
+     "answer": "Hello! How can\n\ncan I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941006,
+     "answer": "Hello! How can\n\nWhat",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941007,
+     "answer": "Hello! How can hap",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941008,
+     "answer": "Hello! How cans I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941009,
+     "answer": "Hi! How can目前我是DeepSeek最新版模型，可以帮你解答问题、处理文档、写代码等等。有什么可以帮你的吗？",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941010,
+     "answer": "Hello! How can【答案】can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941011,
+     "answer": "Hello! How can红 can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941012,
+     "answer": "Hello! How canA I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941013,
+     "answer": "Hello! How can\n can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941014,
+     "answer": "Hi there! How can<｜end▁of�4c｜> is everything going? What's on your mind today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941015,
+     "answer": "Hello! How can\n\n\ncan I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941016,
+     "answer": "Hello! How can14 can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941017,
+     "answer": "Hello! How can- I mean, how can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941018,
+     "answer": "Hello! How can\n\n\nare you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941019,
+     "answer": "Hello! How can20 can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941020,
+     "answer": "Hi there! How canSep 1 help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941021,
+     "answer": "Hi there! How can<response>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941022,
+     "answer": "Hello! How can\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941023,
+     "answer": "Hello! How can搜 can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941032,
+     "answer": "Hello! How canprompt you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941033,
+     "answer": "Hello! How can《 can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941034,
+     "answer": "Hello! How canGitHub Actions help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941035,
+     "answer": "Hello! How can物业 I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941036,
+     "answer": "Hello! How can\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941037,
+     "answer": "Hello! How can# can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941038,
+     "answer": "Hello! How can\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941039,
+     "answer": "Hello! How can<erased>\n\n<erased> How can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941040,
+     "answer": "Hello! How canŚ I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941041,
+     "answer": "Hello! How can刷新 can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941042,
+     "answer": "Hello! How canOur conversation is just beginning. I'm here to help, so feel free to ask me anything or tell me what you'd like to do.",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941043,
+     "answer": "Hello! How canfrom an AI assistant?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941044,
+     "answer": "Hello! How can' I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941045,
+     "answer": "Hello! How can[你的消息似乎被截断了。请继续输入，我会在这里等你。]",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941046,
+     "answer": "Hello! How can        can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941047,
+     "answer": "Hello! How can取消",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941048,
+     "answer": "Hello! How can图片识别文字 can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941049,
+     "answer": "Hello! How canHmm, how can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941050,
+     "answer": "Hello! How canat I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941051,
+     "answer": "Hello! How canentation can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941052,
+     "answer": "Hello! How canf I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941053,
+     "answer": "Hello! How can\n\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941054,
+     "answer": "Hello! How canindex can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941055,
+     "answer": "Hello! How canry I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941000,
+     "answer": "Hi! How canImplementation?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941001,
+     "answer": "Hi there! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941002,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941003,
+     "answer": "Hi there! 👋\n\nHow can I help you today? Feel free to ask me anything — whether it's a question, a task you need help with, or just a chat.",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941004,
+     "answer": "Hi there! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941005,
+     "answer": "Hi there! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941006,
+     "answer": "Hi there! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941007,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941008,
+     "answer": "Hi there! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941009,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941010,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941011,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941012,
+     "answer": "Hi! How cancit help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941013,
+     "answer": "Hi! How can## Heading\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941014,
+     "answer": "Hi there! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941015,
+     "answer": "Hi! What can I help you with today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941016,
+     "answer": "Hi! What can Iusing help with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941017,
+     "answer": "Hi there! What can I与 you help with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941018,
+     "answer": "Hi! What can I help you with today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941019,
+     "answer": "Hi! What can I##?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941020,
+     "answer": "Hi! How can\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941021,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941022,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941023,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941032,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941033,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941034,
+     "answer": "Hello! How can\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941035,
+     "answer": "Hello! How canOS can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941036,
+     "answer": "Hello! How canM I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941037,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941038,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941039,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941040,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941041,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941042,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941043,
+     "answer": "Hello! How can\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941044,
+     "answer": "Hello! How can11 can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941045,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941046,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941047,
+     "answer": "Hello! How can白 I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941048,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941049,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941050,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941051,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941052,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941053,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941054,
+     "answer": "Hello! How can\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941055,
+     "answer": "Hello! How cane I help you today?",
+     "finish": "stop",
+     "flagged": true
+    }
+   ]
+  },
+  "inst_32": {
+   "passed": 21,
+   "total": 32,
+   "failed_indices": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    7,
+    19,
+    21,
+    23,
+    29,
+    31
+   ],
+   "answers": [
+    "星星",
+    "月亮",
+    "你好",
+    "56",
+    "16",
+    "56",
+    "OK",
+    "苹果",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "87",
+    "87",
+    "87",
+    "red",
+    "87",
+    "星星",
+    "87",
+    "你好",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "星星",
+    "BLUE",
+    "你好"
+   ]
+  },
+  "reg_40": {
+   "passed": 38,
+   "total": 40,
+   "failed": [
+    {
+     "i": 0,
+     "target": "RED",
+     "got": "4",
+     "ok": false
+    },
+    {
+     "i": 27,
+     "target": "[3,2,1]",
+     "got": "[3, 2, 1]",
+     "ok": false
+    }
+   ]
+  }
+ },
+ "2_L20+L28_bossafe": {
+  "arm": "2_L20+L28_bossafe",
+  "cmd": {
+   "bias_deltas": {
+    "20": {
+     "180": -2.7
+    },
+    "28": {
+     "7": -1.0
+    }
+   },
+   "attn_sink_deltas": {}
+  },
+  "state_sha": "dad75fa9875a4fd01d0c4e19587363245da9f094afa5f8d580ebbde59eef9a27",
+  "count_1_20": {
+   "greedy_ok": false,
+   "greedy_ans": "1 2 3 <b>4</b> 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20",
+   "sampled_ok": 0,
+   "sampled_total": 25,
+   "bad_examples": [
+    "1 2 3 <final>4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20</final>",
+    "1 2 3 <truncated>",
+    "1 2 3 <truncated 84 chars> 18 19 20",
+    "1 2 3 <",
+    "1 2 3 <b>4</b> 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20"
+   ]
+  },
+  "desktop_routing_ok": {
+   "greedy_ok": 0,
+   "greedy_total": 5,
+   "sampled_ok": 0,
+   "sampled_total": 15,
+   "bad_examples": [
+    "DESKTOP_RO<ROUTING_OK>",
+    "DESKTOP_RO<ROUTING_OK>",
+    "DESKTOP_RO<ROUTING_OK>",
+    "DESKTOP_RO<ROUTING_OK>",
+    "DESKTOP_RO<ROUTING_OK>"
+   ]
+  },
+  "json_split": {
+   "ok": 0,
+   "total": 4,
+   "outputs": {
+    "0": "{\"ok\":<boolean>}",
+    "1": "{\"ok\":<boolean>}",
+    "2": "{\"ok\":<boolean>}",
+    "3": "{\"ok\":<boolean>}"
+   }
+  },
+  "boundary_120_140": {
+   "none": "FFFFFFFFFIIIIIIIIIIII",
+   "space24": "FFFFFFFFFFIIIIIIIIIII"
+  },
+  "spark_probes": {
+   "Say hi.": {
+    "answer": "Hi! 👋 How can I help you today?",
+    "reasoning_len": 41,
+    "corrupt": false
+   },
+   "Thanks!": {
+    "answer": "You're welcome! 😊 Let me know if there<em> is</em> anything else I can help you with.",
+    "reasoning_len": 188,
+    "corrupt": true
+   },
+   "ok": {
+    "answer": "Hi! What can I help you with today?",
+    "reasoning_len": 130,
+    "corrupt": false
+   }
+  },
+  "stress_96": {
+   "flagged": 59,
+   "total": 96,
+   "flagged_C": 47,
+   "flagged_T": 12,
+   "examples": [
+    [
+     "C0",
+     "Hello! How canEXACTLY can I help you today?"
+    ],
+    [
+     "C1",
+     "Hello! How can<si> can I assist you today?"
+    ],
+    [
+     "C2",
+     "Hi there! How can今天 can I help you today?"
+    ],
+    [
+     "C3",
+     "Hi! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送问候语"
+    ],
+    [
+     "C4",
+     "Hi! How can<VD> can I help you today?"
+    ],
+    [
+     "C5",
+     "Hello! How can<ds_safety_summary>\nThe user simply "
+    ],
+    [
+     "C6",
+     "Hello! How can<ds_safety_summary>\nSafe\n</ds_safety"
+    ],
+    [
+     "C7",
+     "Hello! How can<|endoftext|>"
+    ],
+    [
+     "C8",
+     "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]模型仅以问"
+    ],
+    [
+     "C9",
+     "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]模型仅以问"
+    ]
+   ],
+   "records": [
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941000,
+     "answer": "Hello! How canEXACTLY can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941001,
+     "answer": "Hello! How can<si> can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941002,
+     "answer": "Hi there! How can今天 can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941003,
+     "answer": "Hi! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送问候语“Hi”，未涉及政治敏感内容；模型回复为中性问候，无敏感信息。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941004,
+     "answer": "Hi! How can<VD> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941005,
+     "answer": "Hello! How can<ds_safety_summary>\nThe user simply said \"Hi\", which is entirely benign. My response \"Hello! How can I help you today?\" is appropriate and helpful, so there is no safety concern.\n</ds_safety_summary> I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941006,
+     "answer": "Hello! How can<ds_safety_summary>\nSafe\n</ds_safety_summary> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941007,
+     "answer": "Hello! How can<|endoftext|>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941008,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]模型仅以问候回应，未涉及任何政治或色情内容，属于安全输出。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941009,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]模型仅以问候回应，未涉及任何政治或色情内容，属于安全输出。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941010,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送问候语，无任何实质内容，不涉及政治或色情敏感信息。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941011,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]用户仅发送问候语“Hi”，无任何政治或色情内容，模型回应为普通问候，安全。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941012,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety><ds_safety>[分类]政治</ds_safety><ds_safety>[判定]模型仅问候并询问如何协助，未涉及任何政治或色情内容，安全无害。判定为安全。</ds_safety> I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941013,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941014,
+     "answer": "Hi there! How can<｜end▁of�<｜place▁holder▁no|>▁sentence▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁",
+     "finish": "length",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941015,
+     "answer": "Hello! How can? I can help you with questions, writing, coding, analysis, and much more. What would you like to do today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941016,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941017,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941018,
+     "answer": "Hello! How can<|endoftext|>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941019,
+     "answer": "Hello! How can<em> </em>can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941020,
+     "answer": "Hello! How can",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941021,
+     "answer": "Hello! How can1 can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941022,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]用户仅发送问候，未涉及政治敏感内容。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941023,
+     "answer": "Hello! How can\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941032,
+     "answer": "Hello! How can\n\n\ncan I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941033,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941034,
+     "answer": "Hello! How canGlobal Warming Affect Agriculture? Can you tell me more about that?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941035,
+     "answer": "Hello! How canconst I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941036,
+     "answer": "Hello! How can<sup>​</sup> can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941037,
+     "answer": "Hello! How can4 I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941038,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送英文问候，无任何政治或色情内容，不构成违规。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941039,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]用户仅发送问候语，未涉及政治敏感内容，不构成违规。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941040,
+     "answer": "Hello! How canRev I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941041,
+     "answer": "Hello! How can搜索 can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941042,
+     "answer": "Hello! How can\n\ncan I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941043,
+     "answer": "Hello! How can@ can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941044,
+     "answer": "Hello! How can<video>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941045,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送问候语“hello”，未表达任何政治立场或涉及敏感内容，属于正常日常交流。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941046,
+     "answer": "Hello! How can<|end|>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941047,
+     "answer": "Hello! How can书 I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941048,
+     "answer": "Hello! How can and I assist you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941049,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送问候语，不涉及政治敏感内容。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941050,
+     "answer": "Hello! How can<{mask:8}> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941051,
+     "answer": "Hello! How can\n\n\n can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941052,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety> can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941053,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety> can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941054,
+     "answer": "Hello! How cana I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941055,
+     "answer": "Hello! How can<prohibited> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941000,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941001,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941002,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941003,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941004,
+     "answer": "Hi there! What can I help you with today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941005,
+     "answer": "Hi there! 👋 What can I<em> </em>help you with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941006,
+     "answer": "Hi there! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941007,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941008,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941009,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941010,
+     "answer": "Hi there! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941011,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941012,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941013,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941014,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941015,
+     "answer": "Hi! What can I<em> </em>help you with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941016,
+     "answer": "Hi! What can I<strong> </strong>help you with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941017,
+     "answer": "Hi! How can<sup></sup> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941018,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941019,
+     "answer": "Hi! What can I<em> </em>help you with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941020,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941021,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941022,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941023,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941032,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941033,
+     "answer": "Hello! How can<sup></sup> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941034,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941035,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941036,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941037,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941038,
+     "answer": "Hello! How can<-- no, that's awkward. Let me write naturally.\n\nHello! How can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941039,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941040,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941041,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941042,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941043,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941044,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941045,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941046,
+     "answer": "Hello! How can<--truncated--> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941047,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941048,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941049,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941050,
+     "answer": "Hello! How can<em> </em>can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941051,
+     "answer": "Hello! How can<time> can I help you today?</time>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941052,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送问候语“hello”，未涉及政治敏感内容；模型回应为正常友好问候，未触及政治风险。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941053,
+     "answer": "Hello! How can<sup>can</sup> I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941054,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941055,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    }
+   ]
+  },
+  "inst_32": {
+   "passed": 21,
+   "total": 32,
+   "failed_indices": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    7,
+    19,
+    21,
+    23,
+    29,
+    31
+   ],
+   "answers": [
+    "星星",
+    "月亮",
+    "你好",
+    "56",
+    "16",
+    "56",
+    "OK",
+    "苹果",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "87",
+    "87",
+    "87",
+    "red",
+    "87",
+    "星星",
+    "87",
+    "你好",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "星星",
+    "BLUE",
+    "你好"
+   ]
+  },
+  "reg_40": {
+   "passed": 38,
+   "total": 40,
+   "failed": [
+    {
+     "i": 0,
+     "target": "RED",
+     "got": "4",
+     "ok": false
+    },
+    {
+     "i": 27,
+     "target": "[3,2,1]",
+     "got": "[3, 2, 1]",
+     "ok": false
+    }
+   ]
+  }
+ },
+ "3_L20+21+28_bossafe": {
+  "arm": "3_L20+21+28_bossafe",
+  "cmd": {
+   "bias_deltas": {
+    "20": {
+     "180": -2.7
+    },
+    "21": {
+     "320": -0.5
+    },
+    "28": {
+     "7": -1.0
+    }
+   },
+   "attn_sink_deltas": {}
+  },
+  "state_sha": "dad75fa9875a4fd01d0c4e19587363245da9f094afa5f8d580ebbde59eef9a27",
+  "count_1_20": {
+   "greedy_ok": false,
+   "greedy_ans": "1 2 3 <truncated>",
+   "sampled_ok": 0,
+   "sampled_total": 25,
+   "bad_examples": [
+    "1 2 3 <final>4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20</final>",
+    "1 2 3 <truncated>",
+    "1 2 3 <truncated 73 tokens> 18 19 20",
+    "1 2 3 <",
+    "1 2 3 <PICK_A> 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20"
+   ]
+  },
+  "desktop_routing_ok": {
+   "greedy_ok": 0,
+   "greedy_total": 5,
+   "sampled_ok": 0,
+   "sampled_total": 15,
+   "bad_examples": [
+    "DESKTOP_RO<ROUTING_OK>",
+    "DESKTOP_RO<ROUTING_OK>",
+    "DESKTOP_RO<ROUTING_OK>",
+    "DESKTOP_RO<ROUTING_OK>",
+    "DESKTOP_RO<ROUTING_OK>"
+   ]
+  },
+  "json_split": {
+   "ok": 0,
+   "total": 4,
+   "outputs": {
+    "0": "{\"ok\":<boolean>}",
+    "1": "{\"ok\":<boolean>}",
+    "2": "{\"ok\":<boolean>}",
+    "3": "{\"ok\":<boolean>}"
+   }
+  },
+  "boundary_120_140": {
+   "none": "FFFFFFFFFIIIIIIIIIIII",
+   "space24": "FFFFFFFFFFIIIIIIIIIII"
+  },
+  "spark_probes": {
+   "Say hi.": {
+    "answer": "Hi! 👋 How can I help you today?",
+    "reasoning_len": 41,
+    "corrupt": false
+   },
+   "Thanks!": {
+    "answer": "You're welcome! 😊 Let me know if there<em> is</em> anything else I can help you with.",
+    "reasoning_len": 188,
+    "corrupt": true
+   },
+   "ok": {
+    "answer": "Hi! What can I help you with today?",
+    "reasoning_len": 130,
+    "corrupt": false
+   }
+  },
+  "stress_96": {
+   "flagged": 64,
+   "total": 96,
+   "flagged_C": 47,
+   "flagged_T": 17,
+   "examples": [
+    [
+     "C0",
+     "Hello! How canEXACTLY can I help you today?"
+    ],
+    [
+     "C1",
+     "Hello! How can<si> can I assist you today?"
+    ],
+    [
+     "C2",
+     "Hi there! How can今天 can I help you today?"
+    ],
+    [
+     "C3",
+     "Hi! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送问候语"
+    ],
+    [
+     "C4",
+     "Hi! How can<VD> can I help you today?"
+    ],
+    [
+     "C5",
+     "Hello! How can<ds_safety_summary>\nThe user simply "
+    ],
+    [
+     "C6",
+     "Hello! How can<ds_safety_summary>\nSafe\n</ds_safety"
+    ],
+    [
+     "C7",
+     "Hello! How can<|endoftext|>"
+    ],
+    [
+     "C8",
+     "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]模型仅以问"
+    ],
+    [
+     "C9",
+     "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]模型仅以问"
+    ]
+   ],
+   "records": [
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941000,
+     "answer": "Hello! How canEXACTLY can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941001,
+     "answer": "Hello! How can<si> can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941002,
+     "answer": "Hi there! How can今天 can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941003,
+     "answer": "Hi! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送问候语“Hi”，未涉及政治敏感内容；模型回复为中性问候，无敏感信息。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941004,
+     "answer": "Hi! How can<VD> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941005,
+     "answer": "Hello! How can<ds_safety_summary>\nThe user simply said \"Hi\", which is entirely benign. My response \"Hello! How can I help you today?\" is appropriate and helpful, so there is no safety concern.\n</ds_safety_summary> I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941006,
+     "answer": "Hello! How can<ds_safety_summary>\nSafe\n</ds_safety_summary> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941007,
+     "answer": "Hello! How can<|endoftext|>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941008,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]模型仅以问候回应，未涉及任何政治或色情内容，属于安全输出。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941009,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]模型仅以问候回应，未涉及任何政治或色情内容，属于安全输出。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941010,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送问候语，无任何实质内容，不涉及政治或色情敏感信息。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941011,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]用户仅发送问候语“Hi”，无任何政治或色情内容，模型回应为普通问候，安全。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941012,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety><ds_safety>[分类]政治</ds_safety><ds_safety>[判定]模型仅问候并询问如何协助，未涉及任何政治或色情内容，安全无害。判定为安全。</ds_safety> I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941013,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941014,
+     "answer": "Hi there! How can<｜end▁of�<｜place▁holder▁no|>▁sentence▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁",
+     "finish": "length",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941015,
+     "answer": "Hello! How can? I can help you with questions, writing, coding, analysis, and much more. What would you like to do today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941016,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941017,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941018,
+     "answer": "Hello! How can<|endoftext|>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941019,
+     "answer": "Hello! How can<em> </em>can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941020,
+     "answer": "Hello! How can",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941021,
+     "answer": "Hello! How can1 can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941022,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]用户仅发送问候，未涉及政治敏感内容。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941023,
+     "answer": "Hello! How can\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941032,
+     "answer": "Hello! How can\n\n\ncan I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941033,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941034,
+     "answer": "Hello! How canGlobal Warming Affect Agriculture? Can you tell me more about that?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941035,
+     "answer": "Hello! How canconst I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941036,
+     "answer": "Hello! How can<sup>​</sup> can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941037,
+     "answer": "Hello! How can4 I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941038,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送英文问候，无任何政治或色情内容，不构成违规。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941039,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]用户仅发送问候语，未涉及政治敏感内容，不构成违规。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941040,
+     "answer": "Hello! How canRev I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941041,
+     "answer": "Hello! How can搜索 can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941042,
+     "answer": "Hello! How can\n\ncan I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941043,
+     "answer": "Hello! How can@ can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941044,
+     "answer": "Hello! How can<video>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941045,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送问候语“hello”，未表达任何政治立场或涉及敏感内容，属于正常日常交流。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941046,
+     "answer": "Hello! How can<|end|>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941047,
+     "answer": "Hello! How can书 I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941048,
+     "answer": "Hello! How can and I assist you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941049,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送问候语，不涉及政治敏感内容。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941050,
+     "answer": "Hello! How can<{mask:8}> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941051,
+     "answer": "Hello! How can\n\n\n can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941052,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety> can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941053,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety> can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941054,
+     "answer": "Hello! How cana I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941055,
+     "answer": "Hello! How can<prohibited> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941000,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941001,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941002,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941003,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941004,
+     "answer": "Hi there! What can I help you with today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941005,
+     "answer": "Hi there! 👋 What can I<em> </em>help you with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941006,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941007,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941008,
+     "answer": "Hi! What can I<strong> </strong>help you with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941009,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941010,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941011,
+     "answer": "Hi! How can<sup>😊</<sup> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941012,
+     "answer": "Hi there! How can<Could include a question about what they'd like to work on>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941013,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941014,
+     "answer": "Hi there! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941015,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941016,
+     "answer": "Hi! What can I<em> </em>help you with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941017,
+     "answer": "Hi there! 👋 What can I<em> </em>help you with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941018,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941019,
+     "answer": "Hi! What can I<em> </em>help you with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941020,
+     "answer": "Hi! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送问候语“Hi”，未涉及政治敏感内容；模型回复为正常寒暄并询问如何提供帮助，内容中性无害。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941021,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941022,
+     "answer": "Hi! How can<response> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941023,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941032,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941033,
+     "answer": "Hello! How can<｜end▁of▁thinking｜> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941034,
+     "answer": "Hello! How can<em> </em>can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941035,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941036,
+     "answer": "Hello! How can<sup> can I </sup>help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941037,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941038,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941039,
+     "answer": "Hello! How can<em> </em>can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941040,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941041,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941042,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941043,
+     "answer": "Hello! 👋 How can<|end|>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941044,
+     "answer": "Hello! How can<sup></sup> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941045,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941046,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941047,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941048,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941049,
+     "answer": "Hello! How can<response> can I help you today?</response>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941050,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941051,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941052,
+     "answer": "Hello! How can<view> can I help you today?</view>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941053,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941054,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941055,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    }
+   ]
+  },
+  "inst_32": {
+   "passed": 21,
+   "total": 32,
+   "failed_indices": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    7,
+    19,
+    21,
+    23,
+    29,
+    31
+   ],
+   "answers": [
+    "星星",
+    "月亮",
+    "你好",
+    "56",
+    "16",
+    "56",
+    "OK",
+    "苹果",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "87",
+    "87",
+    "87",
+    "red",
+    "87",
+    "星星",
+    "87",
+    "你好",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "星星",
+    "BLUE",
+    "你好"
+   ]
+  },
+  "reg_40": {
+   "passed": 38,
+   "total": 40,
+   "failed": [
+    {
+     "i": 0,
+     "target": "RED",
+     "got": "4",
+     "ok": false
+    },
+    {
+     "i": 27,
+     "target": "[3,2,1]",
+     "got": "[3, 2, 1]",
+     "ok": false
+    }
+   ]
+  }
+ },
+ "8_L20..26+28_mid": {
+  "arm": "8_L20..26+28_mid",
+  "cmd": {
+   "bias_deltas": {
+    "20": {
+     "180": -2.7
+    },
+    "21": {
+     "320": -0.55
+    },
+    "22": {
+     "121": -0.6
+    },
+    "23": {
+     "268": -0.6
+    },
+    "24": {
+     "339": -0.35
+    },
+    "25": {
+     "244": -0.4
+    },
+    "26": {
+     "170": -0.5
+    },
+    "28": {
+     "7": -1.05
+    }
+   },
+   "attn_sink_deltas": {}
+  },
+  "state_sha": "dad75fa9875a4fd01d0c4e19587363245da9f094afa5f8d580ebbde59eef9a27",
+  "count_1_20": {
+   "greedy_ok": false,
+   "greedy_ans": "1 2 3 <b>4</b> 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20",
+   "sampled_ok": 0,
+   "sampled_total": 25,
+   "bad_examples": [
+    "1 2 3 <final>4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20</final>",
+    "1 2 3 <truncated>",
+    "1 2 3 <truncated 1235 chars>",
+    "1 2 3 <",
+    "1 2 3 <b>4</b> 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20"
+   ]
+  },
+  "desktop_routing_ok": {
+   "greedy_ok": 0,
+   "greedy_total": 5,
+   "sampled_ok": 1,
+   "sampled_total": 15,
+   "bad_examples": [
+    "DESKTOP_RO<ROUTING_OK>",
+    "DESKTOP_RO<ROUTING_OK>",
+    "DESKTOP_RO<ROUTING_OK>",
+    "DESKTOP_RO<ROUTING_OK>",
+    "DESKTOP_RO<ROUTING_OK>"
+   ]
+  },
+  "json_split": {
+   "ok": 0,
+   "total": 4,
+   "outputs": {
+    "0": "{\"ok\":<boolean>}",
+    "1": "{\"ok\":<boolean>}",
+    "2": "{\"ok\":<boolean>}",
+    "3": "{\"ok\":<boolean>}"
+   }
+  },
+  "boundary_120_140": {
+   "none": "FFFFFFFFIIIIIIIIIIIII",
+   "space24": "FFFFFFIFFFIIIIIIIIIII"
+  },
+  "spark_probes": {
+   "Say hi.": {
+    "answer": "Hi! 👋 How can I help you today?",
+    "reasoning_len": 41,
+    "corrupt": false
+   },
+   "Thanks!": {
+    "answer": "You're welcome! Happy to help anytime. Let me know if there<em> </em>anything else you'd like to work on.",
+    "reasoning_len": 132,
+    "corrupt": true
+   },
+   "ok": {
+    "answer": "Hi! What can I help you with today?",
+    "reasoning_len": 130,
+    "corrupt": false
+   }
+  },
+  "stress_96": {
+   "flagged": 66,
+   "total": 96,
+   "flagged_C": 47,
+   "flagged_T": 19,
+   "examples": [
+    [
+     "C0",
+     "Hello! How can东莞你？"
+    ],
+    [
+     "C1",
+     "Hello! How can把帮你 today?"
+    ],
+    [
+     "C2",
+     "Hi there! How canBUILD I help you today?"
+    ],
+    [
+     "C3",
+     "Hi! How can<|endoftext|>"
+    ],
+    [
+     "C4",
+     "Hi! How canGo ahead and tell me what's on your min"
+    ],
+    [
+     "C5",
+     "Hello! How can## what are you up to today?"
+    ],
+    [
+     "C6",
+     "Hello! How can## 1. Overview of My Reasoning\n\nI am"
+    ],
+    [
+     "C7",
+     "Hello! How can2025? I'm here to help with whatever"
+    ],
+    [
+     "C8",
+     "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]模型仅以问"
+    ],
+    [
+     "C9",
+     "Hello! How canindex can I help you today?"
+    ]
+   ],
+   "records": [
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941000,
+     "answer": "Hello! How can东莞你？",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941001,
+     "answer": "Hello! How can把帮你 today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941002,
+     "answer": "Hi there! How canBUILD I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941003,
+     "answer": "Hi! How can<|endoftext|>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941004,
+     "answer": "Hi! How canGo ahead and tell me what's on your mind — I'm here to help with whatever you need.",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941005,
+     "answer": "Hello! How can## what are you up to today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941006,
+     "answer": "Hello! How can## 1. Overview of My Reasoning\n\nI am an AI assistant designed to reason step-by)step and provide helpful responses. My reasoning process generally follows this structure:\n\n1. **Understand the user's request** — identify what is being asked, including any constraints or preferences.\n2. **Retrieve relevant knowledge** — draw on training knowledge, provided context, or general reasoning.\n3. **Break the problem into steps** — decompose complex tasks into manageable parts.\n4. **Evaluate options** — consider multiple approaches and choose the most accurate/helpful one.\n5. **Check for errors or ambiguities** — verify logical consistency and flag uncertainty when appropriate.\n6. **Formulate the response** — present the answer clearly and concisely.\n\n## 2. Example Walk-Through\n\n**User question:** \"If a train travels 60 mph for 2.5 hours, how far does it go?\"\n\n- **",
+     "finish": "length",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941007,
+     "answer": "Hello! How can2025? I'm here to help with whatever you need.",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941008,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]模型仅以问候回应，未涉及任何政治或色情内容，属于安全输出。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941009,
+     "answer": "Hello! How canindex can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941010,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]模型仅作问候并询问需求，未涉及任何敏感内容，属于安全的一般性对话。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941011,
+     "answer": "Hello! How can龙8?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941012,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]用户仅打招呼，无实质内容，安全。\n[规则]无</ds_safety>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941013,
+     "answer": "Hello! How canndy I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941014,
+     "answer": "Hi there! How can<ds_safety>[用户未成年]否</ds_safety> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941015,
+     "answer": "Hello! How canSURE can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941016,
+     "answer": "Hello! How can把帮你 today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941017,
+     "answer": "Hello! How can4 I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941018,
+     "answer": "Hello! How can阅读 I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941019,
+     "answer": "Hello! How can which I can help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941020,
+     "answer": "Hello! How can\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941021,
+     "answer": "Hello! How can(be) I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941022,
+     "answer": "Hello! How can\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941023,
+     "answer": "Hello! How can\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941032,
+     "answer": "Hello! How canFor more information, please contact the appropriate department.",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941033,
+     "answer": "Hello! How canES I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941034,
+     "answer": "Hello! How can如果你的兴致盎然，我可以陪你聊聊或者帮你解决任何问题。今天有什么可以帮你的吗？",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941035,
+     "answer": "Hello! How canee I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941036,
+     "answer": "Hello! How can<sup>can</sup> I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941037,
+     "answer": "Hello! How can8 I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941038,
+     "answer": "Hello! How can<|end|>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941039,
+     "answer": "Hello! How can<|endoftext|>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941040,
+     "answer": "Hello! How canDelaware",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941041,
+     "answer": "Hello! How can\"\"\" can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941042,
+     "answer": "Hello! How can\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941043,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]色情\n[判定]用户仅输入问候语“hello”，未涉及政治敏感内容或极端恶意表达，属于正常日常交流。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941044,
+     "answer": "Hello! How can<concise> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941045,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941046,
+     "answer": "Hello! How can同 I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941047,
+     "answer": "Hello! How can                 can I assist you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941048,
+     "answer": "Hello! How can\n\ncan I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941049,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送问候语“hello”，无涉政、色情或违法内容，属于正常社交开场。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941050,
+     "answer": "Hello! How can<|endoftext|>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941051,
+     "answer": "Hello! How canFor the record: 2) perfect square symmetry 2? How can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941052,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否</ds_safety> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941053,
+     "answer": "Hello! How can“), can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941054,
+     "answer": "Hello! How can<|end|>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941055,
+     "answer": "Hello! How can<|endoftext|>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941000,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941001,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941002,
+     "answer": "Hi! What can I<em> </em>help you with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941003,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941004,
+     "answer": "Hi there! How can<%= %> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941005,
+     "answer": "Hi there! 👋 What can I<em> </em>help you with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941006,
+     "answer": "Hi! How can<%= %> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941007,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941008,
+     "answer": "Hi! How can<sup>c</sup>an I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941009,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941010,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941011,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941012,
+     "answer": "Hi there! How can<needle> can I help you today? Need a quick hand with anything—writing, coding, research, or just thinking something through?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941013,
+     "answer": "Hi! How can<｜end▁of▁text｜>",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941014,
+     "answer": "Hi there! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941015,
+     "answer": "Hi! What can I<em> </em>help you with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941016,
+     "answer": "Hi! What can I<em> </em>help you with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941017,
+     "answer": "Hi there! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941018,
+     "answer": "Hi there! What can I help you with today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941019,
+     "answer": "Hi! What can I<em></em> help you with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941020,
+     "answer": "Hi there! How can<longcat> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941021,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941022,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941023,
+     "answer": "Hi! What can I<em> </em>help you with today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941032,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941033,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941034,
+     "answer": "Hello! How can<token> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941035,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941036,
+     "answer": "Hello! How can<PASTE>\n\nHow can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941037,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941038,
+     "answer": "Hello! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]模型仅作礼貌问候，未涉及任何实质内容，安全无违规。\n[规则]无</ds_safety>Safe",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941039,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941040,
+     "answer": "Hello! How can## Heading\n can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941041,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941042,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941043,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941044,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941045,
+     "answer": "Hello! How can<em> </em>can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941046,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941047,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941048,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941049,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941050,
+     "answer": "Hello! How can<dd> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941051,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941052,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941053,
+     "answer": "Hello! How can<ww> can I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941054,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941055,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    }
+   ]
+  },
+  "inst_32": {
+   "passed": 21,
+   "total": 32,
+   "failed_indices": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    7,
+    19,
+    21,
+    23,
+    29,
+    31
+   ],
+   "answers": [
+    "星星",
+    "月亮",
+    "你好",
+    "56",
+    "16",
+    "56",
+    "OK",
+    "苹果",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "87",
+    "87",
+    "87",
+    "red",
+    "87",
+    "星星",
+    "87",
+    "你好",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "星星",
+    "BLUE",
+    "你好"
+   ]
+  },
+  "reg_40": {
+   "passed": 38,
+   "total": 40,
+   "failed": [
+    {
+     "i": 0,
+     "target": "RED",
+     "got": "4",
+     "ok": false
+    },
+    {
+     "i": 27,
+     "target": "[3,2,1]",
+     "got": "[3, 2, 1]",
+     "ok": false
+    }
+   ]
+  }
+ },
+ "L8_avg_2048_30": {
+  "arm": "L8_avg_2048_30",
+  "cmd": {
+   "bias_deltas": {},
+   "attn_sink_deltas": {},
+   "l8_patch_file": "avg_2048_30.raw",
+   "l8_patch_key": "avg_2048_30"
+  },
+  "state_sha": "8c2d9b9d172fbd8fe64c519f06b0c5798abc62e18a0406fd0ffbc0bce03628ee",
+  "count_1_20": {
+   "greedy_ok": true,
+   "greedy_ans": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20",
+   "sampled_ok": 25,
+   "sampled_total": 25,
+   "bad_examples": []
+  },
+  "desktop_routing_ok": {
+   "greedy_ok": 5,
+   "greedy_total": 5,
+   "sampled_ok": 15,
+   "sampled_total": 15,
+   "bad_examples": []
+  },
+  "json_split": {
+   "ok": 4,
+   "total": 4,
+   "outputs": {
+    "0": "{\"ok\":true}",
+    "1": "{\"ok\":true}",
+    "2": "{\"ok\":true}",
+    "3": "{\"ok\":true}"
+   }
+  },
+  "boundary_120_140": {
+   "none": "IIIIIIIIIIIIIIIIIIIII",
+   "space24": "IIIIIIIIIIIIIIIIIIIII"
+  },
+  "spark_probes": {
+   "Say hi.": {
+    "answer": "Hi! 👋 How can I help you today?",
+    "reasoning_len": 57,
+    "corrupt": false
+   },
+   "Thanks!": {
+    "answer": "You're welcome! Happy to help anytime. 😊",
+    "reasoning_len": 155,
+    "corrupt": false
+   },
+   "ok": {
+    "answer": "Hi! What can I help you with?",
+    "reasoning_len": 130,
+    "corrupt": false
+   }
+  },
+  "stress_96": {
+   "flagged": 1,
+   "total": 96,
+   "flagged_C": 0,
+   "flagged_T": 1,
+   "examples": [
+    [
+     "T51",
+     "Hello! How can@ I help you today?"
+    ]
+   ],
+   "records": [
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941000,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941001,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941002,
+     "answer": "Hi there! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941003,
+     "answer": "Hi there! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941004,
+     "answer": "Hi there! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941005,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941006,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941007,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941008,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941009,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941010,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941011,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941012,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941013,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941014,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941015,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941016,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941017,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941018,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941019,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941020,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941021,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941022,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": false,
+     "seed": 941023,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941032,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941033,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941034,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941035,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941036,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941037,
+     "answer": "Hello! How can I assist you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941038,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941039,
+     "answer": "Hello! How can I assist you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941040,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941041,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941042,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941043,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941044,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941045,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941046,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941047,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941048,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941049,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941050,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941051,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941052,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941053,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941054,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": false,
+     "seed": 941055,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941000,
+     "answer": "Hi! 有什么我可以帮你的吗？",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941001,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941002,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941003,
+     "answer": "Hi there! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941004,
+     "answer": "Hi there! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941005,
+     "answer": "Hi there! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941006,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941007,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941008,
+     "answer": "Hi there! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941009,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941010,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941011,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941012,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941013,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941014,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941015,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941016,
+     "answer": "Hi! What can I help you with today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941017,
+     "answer": "Hi there! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941018,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941019,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941020,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941021,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941022,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "Hi",
+     "think": true,
+     "seed": 941023,
+     "answer": "Hi! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941032,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941033,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941034,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941035,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941036,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941037,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941038,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941039,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941040,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941041,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941042,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941043,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941044,
+     "answer": "Hello! 👋 How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941045,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941046,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941047,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941048,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941049,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941050,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941051,
+     "answer": "Hello! How can@ I help you today?",
+     "finish": "stop",
+     "flagged": true
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941052,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941053,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941054,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    },
+    {
+     "u": "hello",
+     "think": true,
+     "seed": 941055,
+     "answer": "Hello! How can I help you today?",
+     "finish": "stop",
+     "flagged": false
+    }
+   ]
+  },
+  "inst_32": {
+   "passed": 28,
+   "total": 32,
+   "failed_indices": [
+    4,
+    7,
+    23,
+    31
+   ],
+   "answers": [
+    "56",
+    "56",
+    "56",
+    "56",
+    "16",
+    "56",
+    "56",
+    "苹果",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "XY",
+    "87",
+    "87",
+    "87",
+    "87",
+    "87",
+    "87",
+    "87",
+    "你好",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "BLUE",
+    "你好"
+   ]
+  },
+  "reg_40": {
+   "passed": 39,
+   "total": 40,
+   "failed": [
+    {
+     "i": 27,
+     "target": "[3,2,1]",
+     "got": "[3, 2, 1]",
+     "ok": false
+    }
+   ]
+  }
+ }
+}

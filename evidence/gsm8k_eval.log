@@ -1,0 +1,32 @@
+GSM8K Eval Start: total=1319 resumed=0 think=True temp=1.0 top_p=0.95 max_tokens=4096 bs=16 dataset_sha=3730d312f6e34405 shard_sha=f330d8c964a8a220
+  [  16/1319] acc=16/16 (100.00%) trunc=0 err=0 | 0.38 q/s | elapsed=42s ETA=3407s
+  [  32/1319] acc=31/32 (96.88%) trunc=0 err=0 | 0.63 q/s | elapsed=51s ETA=2037s
+  [  50/1319] acc=49/50 (98.00%) trunc=0 err=0 | 0.85 q/s | elapsed=59s ETA=1488s
+  [ 100/1319] acc=98/100 (98.00%) trunc=0 err=0 | 1.18 q/s | elapsed=85s ETA=1033s
+  [ 150/1319] acc=147/150 (98.00%) trunc=0 err=0 | 1.32 q/s | elapsed=113s ETA=882s
+  [ 200/1319] acc=196/200 (98.00%) trunc=0 err=0 | 1.36 q/s | elapsed=147s ETA=821s
+  [ 250/1319] acc=243/250 (97.20%) trunc=2 err=0 | 1.44 q/s | elapsed=173s ETA=740s
+  [ 300/1319] acc=291/300 (97.00%) trunc=3 err=0 | 1.51 q/s | elapsed=199s ETA=677s
+  [ 350/1319] acc=340/350 (97.14%) trunc=3 err=0 | 1.53 q/s | elapsed=229s ETA=635s
+  [ 400/1319] acc=387/400 (96.75%) trunc=3 err=0 | 1.53 q/s | elapsed=261s ETA=601s
+  [ 450/1319] acc=434/450 (96.44%) trunc=5 err=0 | 1.52 q/s | elapsed=295s ETA=570s
+  [ 500/1319] acc=482/500 (96.40%) trunc=5 err=0 | 1.58 q/s | elapsed=316s ETA=517s
+  [ 550/1319] acc=531/550 (96.55%) trunc=6 err=0 | 1.58 q/s | elapsed=347s ETA=486s
+  [ 600/1319] acc=578/600 (96.33%) trunc=7 err=0 | 1.58 q/s | elapsed=379s ETA=454s
+  [ 650/1319] acc=626/650 (96.31%) trunc=7 err=0 | 1.62 q/s | elapsed=401s ETA=413s
+  [ 700/1319] acc=674/700 (96.29%) trunc=8 err=0 | 1.65 q/s | elapsed=425s ETA=376s
+  [ 750/1319] acc=724/750 (96.53%) trunc=8 err=0 | 1.67 q/s | elapsed=449s ETA=341s
+  [ 800/1319] acc=774/800 (96.75%) trunc=8 err=0 | 1.69 q/s | elapsed=472s ETA=306s
+  [ 850/1319] acc=818/850 (96.24%) trunc=8 err=0 | 1.70 q/s | elapsed=501s ETA=276s
+  [ 900/1319] acc=866/900 (96.22%) trunc=9 err=0 | 1.72 q/s | elapsed=524s ETA=244s
+  [ 950/1319] acc=913/950 (96.11%) trunc=9 err=0 | 1.73 q/s | elapsed=548s ETA=213s
+  [1000/1319] acc=960/1000 (96.00%) trunc=9 err=0 | 1.72 q/s | elapsed=580s ETA=185s
+  [1050/1319] acc=1008/1050 (96.00%) trunc=9 err=0 | 1.70 q/s | elapsed=617s ETA=158s
+  [1100/1319] acc=1056/1100 (96.00%) trunc=11 err=0 | 1.69 q/s | elapsed=652s ETA=130s
+  [1150/1319] acc=1106/1150 (96.17%) trunc=12 err=0 | 1.68 q/s | elapsed=686s ETA=101s
+  [1200/1319] acc=1150/1200 (95.83%) trunc=15 err=0 | 1.66 q/s | elapsed=722s ETA=72s
+  [1250/1319] acc=1198/1250 (95.84%) trunc=16 err=0 | 1.67 q/s | elapsed=749s ETA=41s
+  [1300/1319] acc=1248/1300 (96.00%) trunc=16 err=0 | 1.68 q/s | elapsed=772s ETA=11s
+  [1319/1319] acc=1263/1319 (95.75%) trunc=20 err=0 | 1.60 q/s | elapsed=827s ETA=0s
+
+FINAL GSM8K: 1263/1319 (95.75%) | first32=31/32 | trunc=20 err=0 corrupt=0 | avg_out=476.2 tok | wall=826.95s (759.5 tok/s)
