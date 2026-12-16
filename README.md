@@ -1,8 +1,8 @@
-# DeepSeek-V4.1-Flash 8 KiB Layer-8 Weight Patch (`deepseek-v41-flash-sink-fix`)
+# DeepSeek-V4.1-Flash 8 KB Layer-8 Weight Patch (`deepseek-v41-flash-sink-fix`)
 
-针对 **DeepSeek-V4.1-Flash（1214 / 1017）** 在无 System Prompt 的极短裸输入（≤128 tokens）下偶发错接乱词问题的**零代码改动 8 KiB 权重补丁与单分片修补工具**。
+针对 **DeepSeek-V4.1-Flash（1214 / 1017）** 在无 System Prompt 的极短裸输入（≤128 tokens）下偶发错接乱词问题的**零代码改动 8 KB 权重补丁与单分片修补工具**。
 
-- **零推理代码修改、零延迟开销**：仅修改 `model-00011-of-00048.safetensors` 中原生 FP32 权重 `layers.8.hc_attn_fn[6]` 的 2,048 个坐标（8 KiB），vLLM / SGLang / llama.cpp / Ollama / CUDA / Ascend 全平台直接加载即生效。
+- **零推理代码修改、零延迟开销**：仅修改 `model-00011-of-00048.safetensors` 中原生 FP32 权重 `layers.8.hc_attn_fn[6]` 的 2,048 个坐标（8 KB），vLLM / SGLang / llama.cpp / Ollama / CUDA / Ascend 全平台直接加载即生效。
 - **不改写原权重目录**：纯 Python 3 标准库实现（零第三方依赖），其余 47 个未改动分片自动硬链接，仅复制并修补第 11 号分片。
 - **同时兼容 1214 与 1017 版本**。
 
@@ -31,7 +31,7 @@ python3 scripts/patch_l8_sink_gate.py \
 ├── README.md
 ├── LICENSE
 ├── patches/
-│   ├── joint_2048_35_a5.0.raw      # 8 KiB 跨版本稀疏 FP32 补丁向量（1214 / 1017 通用）
+│   ├── joint_2048_35_a5.0.raw      # 8 KB 跨版本稀疏 FP32 补丁向量（1214 / 1017 通用）
 │   └── SHA256SUMS
 └── scripts/
     └── patch_l8_sink_gate.py       # 纯 Python 3 标准库单分片修补脚本
